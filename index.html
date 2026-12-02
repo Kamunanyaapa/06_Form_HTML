@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Pendaftaran - Klub Fotografi Senja</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 32px auto; padding: 0 18px; color: #3a2a1a; line-height: 1.6; }
+    header { background: #fff0dc; padding: 18px; border-radius: 12px; }
+    main { margin: 24px 0; }
+    input, select, textarea { padding: 8px; margin-top: 4px; max-width: 100%; }
+    fieldset { border: 1px solid #d8bf9c; padding: 12px; }
+    button { padding: 10px 14px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Formulir Pendaftaran Klub Fotografi Senja</h1>
+    <p>Contoh form tampilan saja; tanpa penyimpanan atau pengiriman ke server.</p>
+  </header>
+
+  <main>
+    <!-- onsubmit="return false;" menahan pengiriman: form ini belum punya backend -->
+    <form action="#" method="get" onsubmit="return false;">
+
+      <!-- label for="nama" terhubung ke input id="nama": klik label, kolom ikut aktif -->
+      <p>
+        <label for="nama">Nama lengkap</label><br>
+        <input id="nama" name="nama" type="text" required placeholder="Tuliskan nama">
+      </p>
+
+      <!-- type="email": browser memeriksa format email -->
+      <p>
+        <label for="email">Email</label><br>
+        <input id="email" name="email" type="email" required placeholder="nama@example.org">
+      </p>
+
+      <!-- type="number": hanya menerima angka, min dan max membatasi rentang -->
+      <p>
+        <label for="angkatan">Tahun angkatan</label><br>
+        <input id="angkatan" name="angkatan" type="number" min="2015" max="2026" required placeholder="contoh: 2024">
+      </p>
+
+      <!-- select: menu pilihan (dropdown) -->
+      <p>
+        <label for="kegiatan">Kegiatan pilihan</label><br>
+        <select id="kegiatan" name="kegiatan" required>
+          <option value="">-- Pilih --</option>
+          <option value="hunting">Hunting foto</option>
+          <option value="editing">Belajar editing dasar</option>
+          <option value="pameran">Pameran karya</option>
+        </select>
+      </p>
+
+      <!-- radio: pilih SATU saja (name sama = satu kelompok) -->
+      <fieldset>
+        <legend>Waktu yang tersedia</legend>
+        <label><input type="radio" name="waktu" value="pagi" required> Pagi</label>
+        <label><input type="radio" name="waktu" value="sore"> Sore</label>
+      </fieldset>
+
+      <!-- textarea: kolom teks panjang -->
+      <p>
+        <label for="alasan">Alasan ingin bergabung</label><br>
+        <textarea id="alasan" name="alasan" rows="4" cols="40"></textarea>
+      </p>
+
+      <!-- checkbox: dicentang atau tidak; required = wajib dicentang -->
+      <p>
+        <label><input type="checkbox" name="setuju" required> Saya memahami bahwa ini hanya simulasi</label>
+      </p>
+
+      <button type="submit">Simulasikan Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+
+    <p><small>Tombol submit sengaja tidak memproses data. Fokus materi ini adalah struktur HTML form.</small></p>
+  </main>
+
+</body>
+</html>
